@@ -1,0 +1,8 @@
+Package: com.ganbi.ocean
+Name: Ocean
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: Water effect for the Nyxian home screen: half-screen water that follows the gyro, with floating app icons.
+Maintainer: Ganbi
+Author: Ganbi
+Section: Tweaks
